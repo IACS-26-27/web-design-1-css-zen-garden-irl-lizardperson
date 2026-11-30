@@ -7,7 +7,7 @@
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 * { box-sizing: border-box; }
-body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
+body { margin: 0; background-image:url("images/backgroundsnakes.png"); background-repeat: repeat; background-size:150px; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
 .page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
 h1, h2, h3, h4 { line-height: 1.2; }
 a { color: #174c82; }
