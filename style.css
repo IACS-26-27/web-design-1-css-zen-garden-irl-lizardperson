@@ -3,7 +3,7 @@
  * Design name: Sneks
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: Snake images by unknown 1500s scientific artists collected by Felix Platter, found on Wikimedia, edited by me
+ * Acknowledgments/Sources: Snake images by unknown 1500s scientific artists collected by Felix Platter, found on Wikimedia, edited by me. Cobra PNG from FreePNGimg, animated by me in ezgif.
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Frijole&display=swap');
@@ -19,25 +19,52 @@ h1 {
       font-weight: 400;
       font-style: normal;
       font-size:xxx-large;
+      margin-top:-10px;
 }
 h2 {
   font-family: "Love Ya Like A Sister", cursive;
     font-weight: 600;
-    font-style: normal;
+    font-size: xx-large;
 }
 h3 {
     font-family: "Love Ya Like A Sister", cursive;
       font-weight: 600;
-      font-style: normal;
+      font-size: xx-large;
 }
 h4 {
   font-family: "Love Ya Like A Sister", cursive;
     font-weight: 500;
-    font-style: normal;
+    font-size: xx-large;
 }
 p {
-  font-family: "Chelsea Market", system-ui;
+  font-family: "Chelsea Market";
     font-weight: 200;
-    font-style: normal;
+    font-size: medium;
+}
+li{
+  font-family: "Chelsea Market";
+  font-weight: 200;
+  font-size: small;
+}
+code {
+  color:rgb(173, 33, 61);
+  font-size:large;
+}
+a {
+    color: rgb(173, 33, 61);
+}
+body::after {
+  content:url("images/cobra-boogie.gif");
+  position:fixed;
+  bottom:15px;
+  right:6px;
+  width:260px;
+  height:260px;
+  background-image: url("images/cobra-boogie.gif");
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:bottom right;
+  z-index:9999;
+  pointer-events:none;
 }
 /* Design the layout and all three sidebar menus yourself. */
